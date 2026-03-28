@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>KidsIDE</title>
+	<link rel = "stylesheet" href = "{{url_for('static', filename = 'style.css')}}">
+</head>
+<body>
+
+<h1>Learn How to Code</h1>
+
+<div id = "lesson">
+	<h2 id = "lesson-title"></h2>
+	<p id = "lesson-description"></p>
+</div>
+
+<div>
+	<button id = "previous-button" onclick = "previousLesson()"> Previous </button>
+	<button id = "next-button" onclick = "nextLesson()"> Next </button>
+</div>
+
+<div id = "editor-container">
+	<pre id = "line-numbers">1</pre>
+	<textarea id = "code" rows = "10" cols = "50"></textarea>
+</div>
+
+<br>
+
+<button onclick = "runCode()" > Run </button>
+<button onclick = "resetCode()" > Reset Code </button>
+
+<pre id = "output"></pre>
+
+<script>
+	const lessons = {{ lessons|tojson }};
+</script>
+
+<script src = "https://cdn.jsdelivr.net/pyodide/v0.23.4/full/pyodide.js"></script>
+<script src = "{{ url_for('static', filename = 'app.js')}}"></script>
+
+</body>
+</html>

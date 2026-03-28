@@ -1,0 +1,35 @@
+#editor-container{
+	display: flex;
+	align-items: stretch;
+	width: fit-content;
+	border: 1px solid #ccc;
+}
+
+#line-numbers{
+	margin: 0;
+	padding: 8px;
+	background-color: #f4f4f4;
+	color: #777;
+	text-align: right;
+	user-select: none;
+	overflow: hidden;
+	min-width: 2.5em;
+	font-family: monospace;
+	font-size: 14px;
+	line-height: 1.4;
+}
+
+#code{
+	margin: 0;
+	padding: 8px;
+	border: none;
+	outline: none;
+	resize: none;
+	font-family: monospace;
+	font-size: 14px;
+	line-height: 1.4;
+	width: 500px;
+	height: 250px;
+	overflow: auto;
+	white-space: pre;
+}
